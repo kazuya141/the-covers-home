@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="THE COVERS — YUI ARIMA Music Live Tour 2026–2027">
+  <title>THE COVERS — HOME</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="ticket-shell">
+    <header class="hero">
+      <div class="brand">
+        <div class="artist pixel-light">YUI ARIMA</div>
+        <h1 class="pixel-orange">THE COVERS</h1>
+        <div class="tour pixel-light">MUSIC LIVE TOUR 2026–2027</div>
+      </div>
+      <div class="live-clock metal-panel">
+        <div class="live-label">LIVE DAY</div>
+        <div class="clock pixel-orange">07:00</div>
+      </div>
+    </header>
+
+    <section class="player metal-panel" aria-label="MD player and message inbox">
+      <div class="panel-heading">
+        <span>MD PLAYER / LCD</span>
+        <span class="power"><i></i> ON</span>
+      </div>
+      <div class="lcd">
+        <div class="lcd-top"><span>MESSAGE INBOX</span><span id="message-count">01 / 08</span></div>
+        <div class="lcd-message">
+          <div class="lcd-meta" id="lcd-meta">07:00 / 141</div>
+          <div class="lcd-text pixel-orange" id="lcd-text">TODAY IS THE DAY!!!</div>
+        </div>
+      </div>
+      <div class="scroll-caption"><span>SCROLL MESSAGE</span><span>5 × 7 DOT MATRIX</span></div>
+      <div class="player-controls">
+        <button class="metal-button" id="prev-message" type="button"><span class="triangle up"></span> UP</button>
+        <span class="select-label">MESSAGE SELECT</span>
+        <button class="metal-button" id="next-message" type="button"><span class="triangle down"></span> DOWN</button>
+      </div>
+    </section>
+
+    <section class="info-row" aria-label="Event information">
+      <div class="info-card metal-panel"><div class="info-label">DISC</div><div class="info-value">AYAKA 20TH BY YUI</div></div>
+      <div class="info-card metal-panel"><div class="info-label">DATE</div><div class="info-value">NOV. 30</div></div>
+      <div class="info-card metal-panel"><div class="info-label">MODE</div><div class="info-value" id="mode-value">HAPPY</div></div>
+    </section>
+
+    <section class="wall metal-panel">
+      <div class="section-heading"><h2>MESSAGE WALL</h2><span>TICKET HOLDERS ONLY</span></div>
+      <div class="message-list" id="message-list" role="listbox" aria-label="Messages">
+        <button class="message-row selected" data-index="0" type="button"><span class="msg-time">07:00 / 141</span><span class="msg-body">TODAY IS THE DAY!!!</span><span class="msg-tag">LCD</span></button>
+        <button class="message-row" data-index="1" type="button"><span class="msg-time">06:58 / KZY</span><span class="msg-body">CANT WAIT TO SEE YUI!!</span><span class="msg-tag"></span></button>
+        <button class="message-row" data-index="2" type="button"><span class="msg-time">06:55 / K.I</span><span class="msg-body">SETLIST STUDY IN PROGRESS</span><span class="msg-tag"></span></button>
+        <button class="message-row" data-index="3" type="button"><span class="msg-time">06:51 / ISI</span><span class="msg-body">LET'S ENJOY TONIGHT!</span><span class="msg-tag"></span></button>
+      </div>
+      <p class="wall-hint">SELECT A MESSAGE TO VIEW ON MD PLAYER</p>
+    </section>
+
+    <section class="send-panel metal-panel">
+      <div class="send-heading"><h2>SEND MESSAGE</h2><span>今日の気持ちを、みんなに届けよう。</span></div>
+      <form id="message-form">
+        <label class="sr-only" for="nickname">Nickname</label>
+        <input id="nickname" maxlength="12" placeholder="NICKNAME" autocomplete="off" required>
+        <label class="sr-only" for="message-input">Message</label>
+        <textarea id="message-input" maxlength="30" rows="1" placeholder="MESSAGE / MAX 30 CHARACTERS" required></textarea>
+        <div class="send-bottom"><span id="char-count">0 / 30</span><button class="send-button" type="submit">SEND ↗</button></div>
+      </form>
+    </section>
+
+    <section class="music-panel metal-panel">
+      <div class="section-heading"><h2>MUSIC PREVIEW</h2><span>SETLIST / 29 TRACKS</span></div>
+      <div class="music-controls">
+        <label class="sr-only" for="track-select">Select track</label>
+        <select id="track-select">
+          <option value="0">01&nbsp; I believe</option>
+          <option value="1">02&nbsp; THIS IS ME</option>
+          <option value="2">03&nbsp; おかえり</option>
+          <option value="3">04&nbsp; ツヨク想う</option>
+          <option value="4">05&nbsp; はじまりのとき</option>
+          <option value="5">06&nbsp; WELL-come</option>
+          <option value="6">07&nbsp; Versailles – ベルサイユ –</option>
+          <option value="7">08&nbsp; Jewelry day</option>
+          <option value="8">09&nbsp; ブルーデイズ</option>
+          <option value="9">10&nbsp; Why</option>
+          <option value="10">11&nbsp; Peace loving people</option>
+          <option value="11">12&nbsp; WINDING ROAD</option>
+          <option value="12">13&nbsp; Feelin’ goo-good</option>
+          <option value="13">14&nbsp; 突き破る本能</option>
+          <option value="14">15&nbsp; You’re where I wanna go</option>
+          <option value="15">16&nbsp; あいことば</option>
+          <option value="16">17&nbsp; 花束じゃなくキミといたい</option>
+          <option value="17">18&nbsp; 三日月</option>
+          <option value="18">19&nbsp; 手をつなごう</option>
+          <option value="19">20&nbsp; 夢を味方に</option>
+          <option value="20">21&nbsp; number one</option>
+          <option value="21">22&nbsp; Real voice</option>
+          <option value="22">23&nbsp; みんな空の下</option>
+          <option value="23">24&nbsp; OK! GO!</option>
+          <option value="24">25&nbsp; To The Moon</option>
+          <option value="25">26&nbsp; にじいろ</option>
+          <option value="26">27&nbsp; beautiful</option>
+          <option value="27">28&nbsp; ありがとうの輪</option>
+          <option value="28">29&nbsp; Wonder!</option>
+        </select>
+        <button class="play-button" id="play-button" type="button"><span id="play-icon">▶</span> <span id="play-label">PLAY</span></button>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      <div class="preview-status" id="preview-status">PREVIEW READY</div>
+    </section>
+
+    <footer class="footer metal-panel"><span>BIG ECHO / NIHONBASHI / TOKYO</span><span>TICKET No. 001</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
